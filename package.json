@@ -1,0 +1,35 @@
+{
+  "name": "webstorageserver",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "stepan rutz",
+  "type": "commonjs",
+  "main": "server.js",
+  "bin": {
+    "webstorageserver": "./dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "npx tsx watch src/server.ts",
+    "check": "npx tsc --noEmit",
+    "lint": "npx @biomejs/biome lint ./src",
+    "format": "npx @biomejs/biome format --write ./src",
+    "fix": "npx @biomejs/biome check --write ./src"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@biomejs/biome": "^2.4.4",
+    "better-sqlite3": "^12.6.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
+  }
+}
